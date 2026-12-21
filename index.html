@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>室生ダムモニター</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="室生ダムモニター">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="widget-panel">
+    <!-- 最上部：黄色タイトル / 時計＋更新 -->
+    <header class="w-header">
+      <h1 class="w-title-yellow">室生ダム お役立ち情報一覧</h1>
+      <div class="w-header-right">
+        <div id="clock" class="w-clock">--年--月--日(-) 午前--:--</div>
+        <button id="btn-refresh" class="w-updated">--:-- 更新</button>
+      </div>
+    </header>
+    <hr class="w-top-divider">
+
+    <!-- 中段左右2分割 -->
+    <section class="w-mid-grid">
+      <!-- 左側：潮・月・気圧 ＋ 履歴・抜粋元ボタン -->
+      <div class="w-left-col">
+        <div class="w-astro-block">
+          <div id="tide-text" class="w-tide">潮: 計算中...</div>
+          <div id="moon-text" class="w-moon">月: 計算中...</div>
+          <div id="pressure-text" class="w-pressure">気圧: ----hPa (--)</div>
+        </div>
+
+        <div class="w-bottom-row">
+          <a href="./history.html" class="w-btn-history">履歴</a>
+          <a href="./sources.html" target="_blank" rel="noopener noreferrer" class="w-btn-source">抜粋元</a>
+        </div>
+      </div>
+
+      <!-- 右側：気象 気圧状況（タップで詳細開閉） -->
+      <div class="w-right-boxes">
+        <div id="weather-box-toggle" class="w-box clickable">
+          <div class="w-box-title">～気象 気圧状況～</div>
+          <div class="w-box-status">気象状況: <span id="weather-status">取得中</span></div>
+          <div class="w-box-hint">▼ タップで解説・7日間予測</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 気象詳細・7日間予測（タップで開閉） -->
+    <section id="weather-detail-panel" class="w-detail-panel" style="display: none;">
+      <div class="w-detail-title">【気象状況の解説】</div>
+      <div id="weather-impact" class="w-detail-text">読み込み中...</div>
+      <div class="w-detail-title" style="margin-top:8px;">【先7日間の変化予測】</div>
+      <div id="weather-forecast" class="w-detail-text">読み込み中...</div>
+      <details class="w-jma-raw">
+        <summary>気象庁 週間天気予報を見る</summary>
+        <div id="weather-reason" class="w-detail-text small">読み込み中...</div>
+      </details>
+    </section>
+
+    <!-- 時間別天気テーブル -->
+    <section class="w-table-section">
+      <div class="w-table-wrap">
+        <table class="w-table">
+          <thead>
+            <tr>
+              <th>時間</th>
+              <th>天気</th>
+              <th>気温</th>
+              <th>降水%</th>
+              <th>降水量</th>
+              <th>風</th>
+            </tr>
+          </thead>
+          <tbody id="weather-tbody">
+            <tr><td colspan="6">読み込み中...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
