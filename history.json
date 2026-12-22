@@ -346,7 +346,7 @@
       },
       "17-23": {
         "slotLabel": "③ PM17:00〜23:59（当日17:00発表基準）",
-        "capturedAt": "12/22 23:03",
+        "capturedAt": "12/22 23:54",
         "analysisText": "海面更正気圧は1031hPaと優勢な高気圧圏内に位置し、気圧傾度が緩やかで安定した気圧配置です。 地上風は南東 1.4m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は4.5℃（露点温度2.6℃・湿潤な空気）、全雲量は34%で雲が点在する空模様です（降水確率10%）。 向こう7日間の気圧振幅は17hPa（ピーク: 12/22の1028hPa ／ ボトム: 12/26の1011hPa）と予想され、12/26前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
@@ -385,7 +385,7 @@
             "tempMax": "8.8",
             "tempMin": "3.6",
             "popMax": "96%",
-            "windText": "南西 6.3m/s",
+            "windText": "南西 7.0m/s",
             "noonPress": 1012,
             "pressDiff": -12
           },
@@ -393,31 +393,31 @@
             "dateLabel": "12/26(土)",
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "4.8",
-            "tempMin": "-2.6",
+            "tempMin": "-1.1",
             "popMax": "86%",
-            "windText": "西 8.0m/s",
+            "windText": "西 7.6m/s",
             "noonPress": 1011,
             "pressDiff": -1
           },
           {
             "dateLabel": "12/27(日)",
             "weatherLabel": "⛈ 雷雨",
-            "tempMax": "1.5",
-            "tempMin": "-3.1",
+            "tempMax": "1.4",
+            "tempMin": "-3.6",
             "popMax": "68%",
-            "windText": "西 7.3m/s",
-            "noonPress": 1018,
-            "pressDiff": 7
+            "windText": "西 7.2m/s",
+            "noonPress": 1017,
+            "pressDiff": 6
           },
           {
             "dateLabel": "12/28(月)",
-            "weatherLabel": "🌧 雨",
-            "tempMax": "6.8",
-            "tempMin": "-2.1",
+            "weatherLabel": "❄ 雪",
+            "tempMax": "6.5",
+            "tempMin": "-2.6",
             "popMax": "32%",
-            "windText": "南西 5.0m/s",
-            "noonPress": 1018,
-            "pressDiff": 0
+            "windText": "南西 5.4m/s",
+            "noonPress": 1020,
+            "pressDiff": 3
           }
         ],
         "jmaWeekly": [
@@ -680,10 +680,10 @@
       "wind": "南東↖1.4m/s"
     },
     "23:00": {
-      "updatedAt": "12/22 23:03",
+      "updatedAt": "12/22 23:54",
       "weatherSlot": "17-23",
       "tide": "大潮",
-      "moon": "満月(13.0)",
+      "moon": "満月(13.1)",
       "pressure": "1031hPa",
       "weatherStatus": "高気圧（安定）",
       "weather": "🌤",
