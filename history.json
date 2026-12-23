@@ -794,6 +794,93 @@
           "・12/28(月)：降水確率 20% ／ 最低 0℃・最高 8℃ ［信頼度:A］",
           "・12/29(火)：降水確率 30% ／ 最低 1℃・最高 11℃ ［信頼度:A］"
         ]
+      },
+      "11-16": {
+        "slotLabel": "② AM11:00〜PM16:59（当日11:00発表基準）",
+        "capturedAt": "12/23 11:02",
+        "analysisText": "気圧は1029hPaで推移しており、目先6時間は緩やかな下降傾向（-2.8hPa）です。 地上風は北東 0.7m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は11.4℃（露点温度4.1℃・適度な湿度）、全雲量は62%で雲が点在する空模様です（降水確率0%）。 向こう7日間の気圧振幅は17hPa（ピーク: 12/23の1028hPa ／ ボトム: 12/26の1011hPa）と予想され、12/26前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "dailyForecast": [
+          {
+            "dateLabel": "12/23(水)",
+            "weatherLabel": "🌧 雨",
+            "tempMax": "12.6",
+            "tempMin": "3.2",
+            "popMax": "85%",
+            "windText": "北東 1.9m/s",
+            "noonPress": 1028,
+            "pressDiff": null
+          },
+          {
+            "dateLabel": "12/24(木)",
+            "weatherLabel": "🌧 雨",
+            "tempMax": "11.5",
+            "tempMin": "4.3",
+            "popMax": "84%",
+            "windText": "西 2.3m/s",
+            "noonPress": 1024,
+            "pressDiff": -4
+          },
+          {
+            "dateLabel": "12/25(金)",
+            "weatherLabel": "🌧 雨",
+            "tempMax": "8.5",
+            "tempMin": "4.0",
+            "popMax": "100%",
+            "windText": "南西 4.2m/s",
+            "noonPress": 1014,
+            "pressDiff": -10
+          },
+          {
+            "dateLabel": "12/26(土)",
+            "weatherLabel": "⛈ 雷雨",
+            "tempMax": "4.7",
+            "tempMin": "-1.6",
+            "popMax": "95%",
+            "windText": "西 6.6m/s",
+            "noonPress": 1011,
+            "pressDiff": -3
+          },
+          {
+            "dateLabel": "12/27(日)",
+            "weatherLabel": "⛈ 雷雨",
+            "tempMax": "1.7",
+            "tempMin": "-2.8",
+            "popMax": "78%",
+            "windText": "西 5.8m/s",
+            "noonPress": 1018,
+            "pressDiff": 7
+          },
+          {
+            "dateLabel": "12/28(月)",
+            "weatherLabel": "🌧 雨",
+            "tempMax": "5.7",
+            "tempMin": "-2.9",
+            "popMax": "41%",
+            "windText": "南西 5.0m/s",
+            "noonPress": 1021,
+            "pressDiff": 3
+          },
+          {
+            "dateLabel": "12/29(火)",
+            "weatherLabel": "🌤 晴れ",
+            "tempMax": "5.7",
+            "tempMin": "0.3",
+            "popMax": "31%",
+            "windText": "西 5.8m/s",
+            "noonPress": 1022,
+            "pressDiff": 1
+          }
+        ],
+        "jmaWeekly": [
+          "発表日時: 2026-12-23 11:00（気象庁 奈良地方気象台 週間天気予報）",
+          "・12/24(木)：降水確率 -- ／ 最低 --・最高 -- ",
+          "・12/25(金)：降水確率 80% ／ 最低 6℃・最高 11℃ ",
+          "・12/26(土)：降水確率 50% ／ 最低 2℃・最高 10℃ ［信頼度:C］",
+          "・12/27(日)：降水確率 40% ／ 最低 0℃・最高 7℃ ［信頼度:B］",
+          "・12/28(月)：降水確率 20% ／ 最低 0℃・最高 9℃ ［信頼度:A］",
+          "・12/29(火)：降水確率 30% ／ 最低 2℃・最高 10℃ ［信頼度:A］",
+          "・12/30(水)：降水確率 30% ／ 最低 2℃・最高 9℃ ［信頼度:A］"
+        ]
       }
     },
     "01:00": {
@@ -912,6 +999,19 @@
       "pop": "0%",
       "rain": "0.0mm",
       "wind": "北東↙0.8m/s"
+    },
+    "11:00": {
+      "updatedAt": "12/23 11:02",
+      "weatherSlot": "11-16",
+      "tide": "大潮",
+      "moon": "満月(13.6)",
+      "pressure": "1029hPa",
+      "weatherStatus": "● 気圧の谷",
+      "weather": "🌤",
+      "temp": "11.4℃",
+      "pop": "0%",
+      "rain": "0.0mm",
+      "wind": "北東↙0.7m/s"
     }
   }
 }
