@@ -1786,8 +1786,8 @@
     "weatherReports": {
       "00-10": {
         "slotLabel": "① AM00:00〜10:59（前日17:00発表基準）",
-        "capturedAt": "12/25 01:51",
-        "analysisText": "気圧は1021hPaで、今後6時間で-3.7hPaの低下が見込まれ、気圧の谷や低気圧・前線の接近による上昇気流が強まる局面です。 地上風は南東 1.0m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は4.7℃（露点温度4.2℃・湿潤な空気）、全雲量は100%で厚い雲に覆われ日較差が抑えられています（降水確率0%）。 向こう7日間の気圧振幅は13hPa（ピーク: 12/28の1023hPa ／ ボトム: 12/25の1010hPa）と予想され、12/25前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "capturedAt": "12/25 02:44",
+        "analysisText": "気圧は1020hPaで、今後6時間で-4.2hPaの低下が見込まれ、気圧の谷や低気圧・前線の接近による上昇気流が強まる局面です。 地上風は北東 1.1m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は5.2℃（露点温度3.8℃・湿潤な空気）、全雲量は71%で雲が点在する空模様です（降水確率0%）。 向こう7日間の気圧振幅は13hPa（ピーク: 12/28の1023hPa ／ ボトム: 12/25の1010hPa）と予想され、12/25前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
             "dateLabel": "12/25(金)",
@@ -1803,25 +1803,25 @@
             "dateLabel": "12/26(土)",
             "weatherLabel": "❄ 雪",
             "tempMax": "4.6",
-            "tempMin": "-1.1",
+            "tempMin": "-1.4",
             "popMax": "98%",
             "windText": "西 4.7m/s",
-            "noonPress": 1011,
-            "pressDiff": 1
+            "noonPress": 1012,
+            "pressDiff": 2
           },
           {
             "dateLabel": "12/27(日)",
-            "weatherLabel": "⛈ 雷雨",
-            "tempMax": "1.9",
-            "tempMin": "-2.7",
+            "weatherLabel": "🌤 晴れ",
+            "tempMax": "2.0",
+            "tempMin": "-1.6",
             "popMax": "81%",
-            "windText": "西 4.4m/s",
+            "windText": "西 3.9m/s",
             "noonPress": 1020,
-            "pressDiff": 9
+            "pressDiff": 8
           },
           {
             "dateLabel": "12/28(月)",
-            "weatherLabel": "⛈ 雷雨",
+            "weatherLabel": "🌤 晴れ",
             "tempMax": "5.8",
             "tempMin": "-3.0",
             "popMax": "12%",
@@ -1884,6 +1884,19 @@
       "pop": "0%",
       "rain": "0.0mm",
       "wind": "南東↖1.0m/s"
+    },
+    "02:00": {
+      "updatedAt": "12/25 02:44",
+      "weatherSlot": "00-10",
+      "tide": "大潮",
+      "moon": "満月(15.5)",
+      "pressure": "1020hPa",
+      "weatherStatus": "高気圧（安定）",
+      "weather": "🌤",
+      "temp": "5.2℃",
+      "pop": "0%",
+      "rain": "0.0mm",
+      "wind": "北東↙1.1m/s"
     }
   }
 }
