@@ -1422,7 +1422,7 @@
       },
       "17-23": {
         "slotLabel": "③ PM17:00〜23:59（当日17:00発表基準）",
-        "capturedAt": "12/24 23:01",
+        "capturedAt": "12/24 23:54",
         "analysisText": "気圧は1023hPaで、今後6時間で-4.4hPaの低下が見込まれ、気圧の谷や低気圧・前線の接近による上昇気流が強まる局面です。 地上風は東 1.4m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は5.5℃（露点温度4.3℃・湿潤な空気）、全雲量は66%で雲が点在する空模様です（降水確率0%）。 向こう7日間の気圧振幅は14hPa（ピーク: 12/24の1024hPa ／ ボトム: 12/25の1010hPa）と予想され、12/25前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
@@ -1450,7 +1450,7 @@
             "weatherLabel": "❄ 雪",
             "tempMax": "4.6",
             "tempMin": "-1.1",
-            "popMax": "100%",
+            "popMax": "98%",
             "windText": "西 4.7m/s",
             "noonPress": 1011,
             "pressDiff": 1
@@ -1460,7 +1460,7 @@
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "1.9",
             "tempMin": "-2.7",
-            "popMax": "88%",
+            "popMax": "81%",
             "windText": "西 4.4m/s",
             "noonPress": 1020,
             "pressDiff": 9
@@ -1470,7 +1470,7 @@
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "5.8",
             "tempMin": "-3.0",
-            "popMax": "16%",
+            "popMax": "12%",
             "windText": "南西 4.8m/s",
             "noonPress": 1023,
             "pressDiff": 3
@@ -1480,7 +1480,7 @@
             "weatherLabel": "🌧 雨",
             "tempMax": "7.5",
             "tempMin": "-0.1",
-            "popMax": "31%",
+            "popMax": "39%",
             "windText": "西 5.9m/s",
             "noonPress": 1021,
             "pressDiff": -2
@@ -1490,7 +1490,7 @@
             "weatherLabel": "☁ 曇り",
             "tempMax": "6.6",
             "tempMin": "-1.2",
-            "popMax": "2%",
+            "popMax": "7%",
             "windText": "西 4.2m/s",
             "noonPress": 1022,
             "pressDiff": 1
@@ -1756,7 +1756,7 @@
       "wind": "北西↘0.5m/s"
     },
     "23:00": {
-      "updatedAt": "12/24 23:01",
+      "updatedAt": "12/24 23:54",
       "weatherSlot": "17-23",
       "tide": "大潮",
       "moon": "満月(15.4)",
