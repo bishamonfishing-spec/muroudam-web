@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12/24 11:03",
+  "updatedAt": "12/24 11:54",
   "dateKey": "2026-12-24",
   "hourKey": "11:00",
   "weatherSlot": "11-16",
@@ -9,7 +9,7 @@
   "weatherStatus": "高気圧（安定）",
   "weather": "☀",
   "temp": "10.3℃",
-  "pop": "2%",
+  "pop": "4%",
   "rain": "0.0mm",
   "wind": "北西↘2.5m/s"
 }
