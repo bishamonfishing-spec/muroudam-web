@@ -2337,28 +2337,28 @@
     "weatherReports": {
       "00-10": {
         "slotLabel": "① AM00:00〜10:59（前日17:00発表基準）",
-        "capturedAt": "12/26 02:41",
-        "analysisText": "気圧は1010hPaで推移しており、目先6時間は緩やかな上昇傾向（+2.5hPa）です。 地上風は西の風3.9m/sで、山間部の地形に沿った気流が流れています。 現在の気温は4.0℃（露点温度-2.2℃・適度な湿度）、全雲量は51%で雲が点在する空模様です（降水確率0%）。 向こう7日間の気圧振幅は25hPa（ピーク: 12/30の1024hPa ／ ボトム: 1/1の999hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "capturedAt": "12/26 03:49",
+        "analysisText": "気圧は1010hPaで推移しており、目先6時間は緩やかな上昇傾向（+2.6hPa）です。 地上風は西の風3.7m/sで、山間部の地形に沿った気流が流れています。 現在の気温は3.0℃（露点温度-1.9℃・適度な湿度）、全雲量は21%で雲が点在する空模様です（降水確率0%）。 向こう7日間の気圧振幅は25hPa（ピーク: 12/30の1024hPa ／ ボトム: 1/1の999hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
             "dateLabel": "12/26(土)",
             "weatherLabel": "❄ 雪",
             "tempMax": "5.0",
-            "tempMin": "-2.1",
+            "tempMin": "-2.0",
             "popMax": "100%",
             "windText": "西 4.3m/s",
-            "noonPress": 1013,
+            "noonPress": 1012,
             "pressDiff": null
           },
           {
             "dateLabel": "12/27(日)",
             "weatherLabel": "❄ 雪",
-            "tempMax": "1.7",
-            "tempMin": "-1.7",
+            "tempMax": "1.6",
+            "tempMin": "-1.6",
             "popMax": "84%",
-            "windText": "西 4.2m/s",
+            "windText": "西 4.4m/s",
             "noonPress": 1020,
-            "pressDiff": 7
+            "pressDiff": 8
           },
           {
             "dateLabel": "12/28(月)",
@@ -2448,6 +2448,19 @@
       "pop": "0%",
       "rain": "0.0mm",
       "wind": "西→3.9m/s"
+    },
+    "03:00": {
+      "updatedAt": "12/26 03:49",
+      "weatherSlot": "00-10",
+      "tide": "中潮",
+      "moon": "満月(16.8)",
+      "pressure": "1010hPa",
+      "weatherStatus": "⚠ 雷を伴",
+      "weather": "🌤",
+      "temp": "3.0℃",
+      "pop": "0%",
+      "rain": "0.0mm",
+      "wind": "西→3.7m/s"
     }
   }
 }
