@@ -1,15 +1,15 @@
 {
-  "updatedAt": "12/25 19:47",
+  "updatedAt": "12/25 20:42",
   "dateKey": "2026-12-25",
-  "hourKey": "19:00",
+  "hourKey": "20:00",
   "weatherSlot": "17-23",
   "tide": "大潮",
   "moon": "満月(16.4)",
-  "pressure": "1007hPa",
+  "pressure": "1008hPa",
   "weatherStatus": "⚠ 雷を伴",
   "weather": "☁",
-  "temp": "7.3℃",
-  "pop": "17%",
+  "temp": "7.5℃",
+  "pop": "63%",
   "rain": "0.0mm",
-  "wind": "西→3.1m/s"
+  "wind": "西→3.2m/s"
 }
