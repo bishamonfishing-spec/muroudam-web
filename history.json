@@ -2914,14 +2914,14 @@
     "weatherReports": {
       "00-10": {
         "slotLabel": "① AM00:00〜10:59（前日17:00発表基準）",
-        "capturedAt": "12/27 01:39",
-        "analysisText": "気圧は1017hPaで推移しており、目先6時間は緩やかな上昇傾向（+2.8hPa）です。 地上風は西の風2.6m/sで、山間部の地形に沿った気流が流れています。 現在の気温は-1.0℃（露点温度-4.5℃・適度な湿度）、全雲量は43%で雲が点在する空模様です（降水確率50%）。 向こう7日間の気圧振幅は23hPa（ピーク: 12/30の1026hPa ／ ボトム: 1/1の1003hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "capturedAt": "12/27 02:36",
+        "analysisText": "気圧は1018hPaで推移しており、目先6時間は緩やかな上昇傾向（+2.7hPa）です。 地上風は西の風2.9m/sで、山間部の地形に沿った気流が流れています。 現在の気温は-0.9℃（露点温度-4.4℃・適度な湿度）、全雲量は27%で雲が点在する空模様です（降水確率64%）。 向こう7日間の気圧振幅は23hPa（ピーク: 12/30の1026hPa ／ ボトム: 1/1の1003hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
             "dateLabel": "12/27(日)",
             "weatherLabel": "🌤 晴れ",
             "tempMax": "1.4",
-            "tempMin": "-2.0",
+            "tempMin": "-1.6",
             "popMax": "78%",
             "windText": "西 4.4m/s",
             "noonPress": 1020,
@@ -2929,8 +2929,8 @@
           },
           {
             "dateLabel": "12/28(月)",
-            "weatherLabel": "🌤 晴れ",
-            "tempMax": "7.6",
+            "weatherLabel": "🌧 雨",
+            "tempMax": "7.3",
             "tempMin": "-3.0",
             "popMax": "57%",
             "windText": "南西 2.8m/s",
@@ -2940,12 +2940,12 @@
           {
             "dateLabel": "12/29(火)",
             "weatherLabel": "🌧 雨",
-            "tempMax": "8.5",
-            "tempMin": "-0.4",
+            "tempMax": "7.8",
+            "tempMin": "2.1",
             "popMax": "49%",
-            "windText": "西 4.7m/s",
-            "noonPress": 1019,
-            "pressDiff": -3
+            "windText": "西 3.7m/s",
+            "noonPress": 1020,
+            "pressDiff": -2
           },
           {
             "dateLabel": "12/30(水)",
@@ -2955,7 +2955,7 @@
             "popMax": "0%",
             "windText": "西 3.4m/s",
             "noonPress": 1026,
-            "pressDiff": 7
+            "pressDiff": 6
           },
           {
             "dateLabel": "12/31(木)",
@@ -3012,6 +3012,19 @@
       "pop": "50%",
       "rain": "0.0mm",
       "wind": "西→2.6m/s"
+    },
+    "02:00": {
+      "updatedAt": "12/27 02:36",
+      "weatherSlot": "00-10",
+      "tide": "中潮",
+      "moon": "満月(17.8)",
+      "pressure": "1018hPa",
+      "weatherStatus": "⚠ 雷を伴",
+      "weather": "🌤",
+      "temp": "-0.9℃",
+      "pop": "64%",
+      "rain": "0.0mm",
+      "wind": "西→2.9m/s"
     }
   }
 }
