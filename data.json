@@ -1,7 +1,7 @@
 {
-  "updatedAt": "12/27 20:42",
+  "updatedAt": "12/27 21:51",
   "dateKey": "2026-12-27",
-  "hourKey": "20:00",
+  "hourKey": "21:00",
   "weatherSlot": "17-23",
   "tide": "中潮",
   "moon": "下弦(18.7)",
@@ -11,5 +11,5 @@
   "temp": "-0.8℃",
   "pop": "0%",
   "rain": "0.0mm",
-  "wind": "南西↗1.4m/s"
+  "wind": "南西↗1.0m/s"
 }
