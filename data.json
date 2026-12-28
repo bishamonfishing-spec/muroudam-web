@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12/28 23:09",
+  "updatedAt": "12/28 23:58",
   "dateKey": "2026-12-28",
   "hourKey": "23:00",
   "weatherSlot": "17-23",
@@ -9,7 +9,7 @@
   "weatherStatus": "● 気圧の谷",
   "weather": "🌤",
   "temp": "3.6℃",
-  "pop": "66%",
+  "pop": "48%",
   "rain": "0.0mm",
   "wind": "南西↗2.0m/s"
 }
