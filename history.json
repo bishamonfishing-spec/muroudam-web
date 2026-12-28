@@ -4003,15 +4003,15 @@
     "weatherReports": {
       "00-10": {
         "slotLabel": "① AM00:00〜10:59（前日17:00発表基準）",
-        "capturedAt": "12/29 07:45",
-        "analysisText": "気圧は1022hPaで推移しており、目先6時間は緩やかな下降傾向（-1.7hPa）です。 地上風は南西 2.3m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は3.6℃（露点温度3.1℃・湿潤な空気）、全雲量は10%で放射冷却や日射による昼夜の日較差が大きくなりやすい状況です。 向こう7日間の気圧振幅は21hPa（ピーク: 12/30の1026hPa ／ ボトム: 1/1の1005hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "capturedAt": "12/29 08:43",
+        "analysisText": "気圧は1023hPaで推移しており、目先6時間は緩やかな下降傾向（-2.0hPa）です。 地上風は南西の風2.5m/sで、山間部の地形に沿った気流が流れています。 現在の気温は3.9℃（露点温度3.1℃・湿潤な空気）、全雲量は6%で放射冷却や日射による昼夜の日較差が大きくなりやすい状況です。 向こう7日間の気圧振幅は21hPa（ピーク: 12/30の1026hPa ／ ボトム: 1/1の1005hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
             "dateLabel": "12/29(火)",
             "weatherLabel": "🌧 雨",
             "tempMax": "7.0",
             "tempMin": "1.7",
-            "popMax": "43%",
+            "popMax": "84%",
             "windText": "西 3.9m/s",
             "noonPress": 1021,
             "pressDiff": null
@@ -4041,7 +4041,7 @@
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "6.1",
             "tempMin": "-0.5",
-            "popMax": "96%",
+            "popMax": "98%",
             "windText": "西 10.0m/s",
             "noonPress": 1005,
             "pressDiff": -12
@@ -4051,7 +4051,7 @@
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "3.6",
             "tempMin": "-1.1",
-            "popMax": "29%",
+            "popMax": "20%",
             "windText": "西 8.1m/s",
             "noonPress": 1018,
             "pressDiff": 13
@@ -4061,7 +4061,7 @@
             "weatherLabel": "🌧 雨",
             "tempMax": "4.7",
             "tempMin": "-0.7",
-            "popMax": "47%",
+            "popMax": "57%",
             "windText": "西 6.2m/s",
             "noonPress": 1020,
             "pressDiff": 2
@@ -4071,7 +4071,7 @@
             "weatherLabel": "🌧 雨",
             "tempMax": "6.8",
             "tempMin": "-0.7",
-            "popMax": "33%",
+            "popMax": "42%",
             "windText": "南西 5.1m/s",
             "noonPress": 1020,
             "pressDiff": 0
@@ -4179,6 +4179,19 @@
       "pop": "16%",
       "rain": "0.0mm",
       "wind": "南西↗2.3m/s"
+    },
+    "08:00": {
+      "updatedAt": "12/29 08:43",
+      "weatherSlot": "00-10",
+      "tide": "中潮",
+      "moon": "下弦(20.3)",
+      "pressure": "1023hPa",
+      "weatherStatus": "高気圧（安定）",
+      "weather": "☀",
+      "temp": "3.9℃",
+      "pop": "16%",
+      "rain": "0.0mm",
+      "wind": "南西↗2.5m/s"
     }
   }
 }
