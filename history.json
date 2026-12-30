@@ -5053,26 +5053,26 @@
     "weatherReports": {
       "00-10": {
         "slotLabel": "① AM00:00〜10:59（前日17:00発表基準）",
-        "capturedAt": "12/31 07:43",
-        "analysisText": "気圧は1019hPaで、今後6時間で-7.8hPaの低下が見込まれ、気圧の谷や低気圧・前線の接近による上昇気流が強まる局面です。 地上風は南東 1.4m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は2.2℃（露点温度-1.1℃・適度な湿度）、全雲量は73%で雲が点在する空模様です（降水確率34%）。 向こう7日間の気圧振幅は17hPa（ピーク: 1/5の1024hPa ／ ボトム: 1/1の1007hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
+        "capturedAt": "12/31 08:39",
+        "analysisText": "気圧は1019hPaで、今後6時間で-8.9hPaの低下が見込まれ、気圧の谷や低気圧・前線の接近による上昇気流が強まる局面です。 地上風は東 1.2m/sと弱く、局地的な風系が主体で対流は穏やかです。 現在の気温は2.8℃（露点温度1.3℃・湿潤な空気）、全雲量は58%で雲が点在する空模様です（降水確率21%）。 向こう7日間の気圧振幅は17hPa（ピーク: 1/5の1024hPa ／ ボトム: 1/1の1007hPa）と予想され、1/1前後に低気圧・気圧の谷の通過に伴う天候変化が見込まれます。",
         "dailyForecast": [
           {
             "dateLabel": "12/31(木)",
             "weatherLabel": "🌧 雨",
-            "tempMax": "8.8",
+            "tempMax": "7.7",
             "tempMin": "1.4",
-            "popMax": "98%",
-            "windText": "東 2.6m/s",
+            "popMax": "100%",
+            "windText": "東 2.8m/s",
             "noonPress": 1013,
             "pressDiff": null
           },
           {
             "dateLabel": "1/1(金)",
             "weatherLabel": "🌧 雨",
-            "tempMax": "5.8",
+            "tempMax": "5.6",
             "tempMin": "-1.5",
-            "popMax": "96%",
-            "windText": "西 5.5m/s",
+            "popMax": "100%",
+            "windText": "西 5.4m/s",
             "noonPress": 1007,
             "pressDiff": -6
           },
@@ -5081,7 +5081,7 @@
             "weatherLabel": "☁ 曇り",
             "tempMax": "3.1",
             "tempMin": "-1.5",
-            "popMax": "63%",
+            "popMax": "54%",
             "windText": "西 4.7m/s",
             "noonPress": 1017,
             "pressDiff": 10
@@ -5091,7 +5091,7 @@
             "weatherLabel": "☁ 曇り",
             "tempMax": "3.7",
             "tempMin": "-1.1",
-            "popMax": "69%",
+            "popMax": "65%",
             "windText": "西 5.9m/s",
             "noonPress": 1020,
             "pressDiff": 3
@@ -5101,7 +5101,7 @@
             "weatherLabel": "🌧 雨",
             "tempMax": "5.3",
             "tempMin": "-1.6",
-            "popMax": "24%",
+            "popMax": "18%",
             "windText": "西 6.8m/s",
             "noonPress": 1023,
             "pressDiff": 3
@@ -5111,7 +5111,7 @@
             "weatherLabel": "🌧 雨",
             "tempMax": "4.6",
             "tempMin": "-1.2",
-            "popMax": "20%",
+            "popMax": "16%",
             "windText": "西 6.5m/s",
             "noonPress": 1024,
             "pressDiff": 1
@@ -5121,7 +5121,7 @@
             "weatherLabel": "⛈ 雷雨",
             "tempMax": "4.5",
             "tempMin": "-2.3",
-            "popMax": "15%",
+            "popMax": "24%",
             "windText": "西 6.1m/s",
             "noonPress": 1020,
             "pressDiff": -4
@@ -5229,6 +5229,19 @@
       "pop": "34%",
       "rain": "0.0mm",
       "wind": "南東↖1.4m/s"
+    },
+    "08:00": {
+      "updatedAt": "12/31 08:39",
+      "weatherSlot": "00-10",
+      "tide": "小潮",
+      "moon": "下弦(22.3)",
+      "pressure": "1019hPa",
+      "weatherStatus": "▲ 冬型の気圧配置",
+      "weather": "🌤",
+      "temp": "2.8℃",
+      "pop": "21%",
+      "rain": "0.0mm",
+      "wind": "東←1.2m/s"
     }
   }
 }
