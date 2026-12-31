@@ -1,15 +1,15 @@
 {
-  "updatedAt": "01/01 01:51",
+  "updatedAt": "01/01 02:48",
   "dateKey": "2027-01-01",
-  "hourKey": "01:00",
+  "hourKey": "02:00",
   "weatherSlot": "00-10",
   "tide": "小潮",
-  "moon": "下弦(23.0)",
+  "moon": "下弦(23.1)",
   "pressure": "1002hPa",
   "weatherStatus": "▲ 冬型の気圧配置",
   "weather": "🌧",
-  "temp": "5.2℃",
-  "pop": "95%",
+  "temp": "5.3℃",
+  "pop": "94%",
   "rain": "0.2mm",
-  "wind": "南西↗1.3m/s"
+  "wind": "西→2.1m/s"
 }
